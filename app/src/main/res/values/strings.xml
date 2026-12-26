@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reader</string>
+    <string name="home_overline">Reader</string>
+    <string name="home_recent">Recent</string>
+    <string name="home_library">Library</string>
+    <string name="home_folders">Folders</string>
+    <string name="home_search_hint">Search books</string>
+    <string name="home_empty_title">No books yet</string>
+    <string name="home_empty_body">Open a PDF to start reading.</string>
+    <string name="home_empty_search">No matches.</string>
+    <string name="open_pdf">Open a PDF</string>
+    <string name="reader_empty_title">No document</string>
+    <string name="reader_page_empty">—</string>
+    <string name="nav_contents">Contents</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_view">View</string>
+    <string name="nav_more">More</string>
+    <string name="back">Back</string>
+    <string name="not_yet">Not in this build</string>
+</resources>

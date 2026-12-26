@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reader</string>
+    <string name="home_overline">Reader</string>
+    <string name="home_recent">ادامه</string>
+    <string name="home_library">کتابخانه</string>
+    <string name="home_folders">پوشه‌ها</string>
+    <string name="home_search_hint">جستجوی کتاب</string>
+    <string name="home_empty_title">هنوز کتابی نیست</string>
+    <string name="home_empty_body">یک PDF باز کن تا خواندن شروع شود.</string>
+    <string name="home_empty_search">چیزی پیدا نشد.</string>
+    <string name="open_pdf">باز کردن PDF</string>
+    <string name="reader_empty_title">سندی باز نیست</string>
+    <string name="reader_page_empty">—</string>
+    <string name="nav_contents">فهرست</string>
+    <string name="nav_search">جستجو</string>
+    <string name="nav_view">نما</string>
+    <string name="nav_more">بیشتر</string>
+    <string name="back">برگشت</string>
+    <string name="not_yet">در این نسخه نیست</string>
+</resources>
